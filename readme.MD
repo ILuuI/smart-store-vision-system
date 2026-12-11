@@ -5,10 +5,11 @@
 
 <div align="center">
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square&logo=python)](https://www.python.org/)
-[![YOLOv8](https://img.shields.io/badge/Model-YOLOv8-purple?style=flat-square)](https://github.com/ultralytics/ultralytics)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?style=flat-square&logo=tensorflow)](https://www.tensorflow.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C?style=flat-square&logo=pytorch)](https://pytorch.org/)
+[![Language: Python 3.8+](https://img.shields.io/badge/Language-Python%203.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Detection: YOLOv8](https://img.shields.io/badge/Detection-YOLOv8-5627C8?style=flat-square)](https://github.com/ultralytics/ultralytics)
+[![Framework: TensorFlow 2.x](https://img.shields.io/badge/Framework-TensorFlow%202.x-A84A00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![Framework: PyTorch 2.0+](https://img.shields.io/badge/Framework-PyTorch%202.0%2B-C23B20?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
 **Universidad de Sucre · Sincelejo-Sucre, Colombia**
